@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>کجا بریم؟ | پیشنهاد تفریح در تهران</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="shared.css"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="top"><nav><b>🎯 کجا بریم؟</b><a href="index.html">← صفحه اصلی</a></nav><h1>امروز چه حالی داری؟</h1><p>چند تا انتخاب بکن، بقیه‌اش با ما</p></div>
+<main>
+<form id="form">
+<div class="g"><span>👥 چند نفرید؟</span><div class="stepper"><button type="button" id="plus">+</button><output id="people">4</output><button type="button" id="minus">−</button></div></div>
+<div class="g"><span>📍 کدوم ناحیه؟</span><div class="chips" data-k="zone"><button type="button" class="on" data-v="">همه‌جا</button><button type="button" data-v="north">شمال</button><button type="button" data-v="center">مرکز</button><button type="button" data-v="south">جنوب</button><button type="button" data-v="east">شرق</button><button type="button" data-v="west">غرب</button></div></div>
+<div class="g"><span>🎈 چه تفریحی؟</span><div class="chips" data-k="cat" id="cats"><button type="button" class="on" data-v="">همه</button></div></div>
+<div class="g"><span>💸 بودجه هر نفر</span><div class="chips" data-k="budget"><button type="button" class="on" data-v="">مهم نیست</button><button type="button" data-v="150000">تا ۱۵۰ هزار</button><button type="button" data-v="300000">تا ۳۰۰ هزار</button><button type="button" data-v="600000">تا ۶۰۰ هزار</button><button type="button" data-v="1000000">تا ۱ میلیون</button></div></div>
+<div class="g"><span>💞 با کی میری؟</span><div class="chips" data-k="who"><button type="button" class="on" data-v="">مهم نیست</button><button type="button" data-v="solo">تنها</button><button type="button" data-v="couple">دونفره</button><button type="button" data-v="friends">دوستان</button><button type="button" data-v="family">خانواده</button><button type="button" data-v="kids">با بچه</button><button type="button" data-v="colleagues">همکاران</button></div></div>
+<div class="g"><span>🕒 چه ساعتی؟</span><div class="chips" data-k="time"><button type="button" class="on" data-v="">مهم نیست</button><button type="button" data-v="morning">صبح</button><button type="button" data-v="afternoon">بعدازظهر</button><button type="button" data-v="evening">عصر</button><button type="button" data-v="night">شب</button></div></div>
+<button class="btn" type="submit">پیشنهاد بده 🎲</button>
+</form>
+<section id="result"></section><div id="map" hidden></div>
+</main>
+<footer><span id="count"></span> مکان در دیتابیس · اطلاعات ممکن است قدیمی باشد؛ قبل از رفتن تماس بگیرید.</footer>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

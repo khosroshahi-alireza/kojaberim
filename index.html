@@ -1,37 +1,28 @@
 <!doctype html>
-<html lang="fa" dir="rtl">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="fa" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>کجا بریم؟ | پیشنهاد تفریح در تهران</title>
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-<header><h1>🎯 کجا بریم؟</h1><p>چند نفرید و چه حالی دارید؟ یک تفریح در تهران پیشنهاد می‌دهیم.</p></header>
-<main>
-<form id="form">
-  <label>تعداد نفرات <input type="number" id="people" min="1" max="50" value="4"></label>
-  <label>ناحیه
-    <select id="zone"><option value="">مهم نیست</option><option value="north">شمال</option><option value="center">مرکز</option><option value="south">جنوب</option><option value="east">شرق</option><option value="west">غرب</option></select>
-  </label>
-  <label>نوع تفریح <select id="cat"><option value="">همه</option></select></label>
-  <label>بودجه هر نفر (تومان)
-    <select id="budget"><option value="">مهم نیست</option><option value="150000">تا ۱۵۰ هزار</option><option value="300000">تا ۳۰۰ هزار</option><option value="600000">تا ۶۰۰ هزار</option><option value="1000000">تا ۱ میلیون</option></select>
-  </label>
-  <label>با چه کسی؟
-    <select id="who"><option value="">مهم نیست</option><option value="solo">تنها</option><option value="couple">دونفره</option><option value="friends">دوستانه</option><option value="family">خانوادگی</option><option value="kids">با بچه</option><option value="colleagues">همکاری</option></select>
-  </label>
-  <label>زمان
-    <select id="time"><option value="">مهم نیست</option><option value="morning">صبح</option><option value="afternoon">بعدازظهر</option><option value="evening">عصر</option><option value="night">شب</option></select>
-  </label>
-  <button type="submit">پیشنهاد بده 🎲</button>
-</form>
-<section id="result"></section>
-<div id="map" hidden></div>
-</main>
-<footer><span id="count"></span> مکان در دیتابیس · اطلاعات ممکن است قدیمی باشد؛ قبل از رفتن تماس بگیرید.</footer>
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-<script src="app.js"></script>
-</body>
-</html>
+<meta name="description" content="دوستانت رو جمع کن، ما بگیم کجا بریم! پیشنهاد تفریح در تهران بر اساس تعداد نفرات، ناحیه و بودجه.">
+<link rel="stylesheet" href="shared.css"><link rel="stylesheet" href="landing.css">
+</head><body>
+<div class="blob b1"></div><div class="blob b2"></div>
+<nav><b class="grad">🎯 کجا بریم؟</b><a class="btn ghost" href="app.html">شروع کن</a></nav>
+<section class="hero">
+  <span class="pill">✨ رایگان · بدون ثبت‌نام</span>
+  <h1>دیگه نپرس <span class="grad">«کجا بریم؟»</span></h1>
+  <p>تعداد نفرات، ناحیه و بودجه‌ت رو بگو؛ ما یه مکان و یه تفریح توی تهران بهت پیشنهاد می‌دیم.</p>
+  <a class="btn" href="app.html">یه پیشنهاد بده 🎲</a>
+  <div class="stats"><div><b id="n">۱۵۰+</b>مکان</div><div><b>۲۲</b>منطقه</div><div><b>۲۷</b>نوع تفریح</div></div>
+</section>
+<section class="sec"><h2>چطور کار می‌کنه؟</h2>
+<div class="grid3">
+<div class="f"><i>1</i><h3>بگو چندنفرید</h3><p>از تنهایی تا گروه ۲۰ نفره.</p></div>
+<div class="f"><i>2</i><h3>ناحیه و حال‌وهوا</h3><p>شمال، جنوب، شرق، غرب یا مرکز. کافه یا اتاق فرار؟</p></div>
+<div class="f"><i>3</i><h3>برو که رفتی!</h3><p>آدرس، هزینه، ساعت کار و مسیریابی یک‌جا.</p></div>
+</div></section>
+<section class="sec"><h2>همه‌جور تفریحی</h2>
+<div class="tags"><span>☕ کافه</span><span>🍽 رستوران</span><span>🛍 مال</span><span>🔐 اتاق فرار</span><span>🎳 بولینگ</span><span>🎱 بیلیارد</span><span>🏎 کارتینگ</span><span>🎯 پینت‌بال</span><span>🎢 شهربازی</span><span>🎬 سینما</span><span>🎭 تئاتر</span><span>🏛 موزه</span><span>🌳 پارک</span><span>🥾 طبیعت‌گردی</span><span>🥽 VR</span><span>🎲 بردگیم</span><span>💆 اسپا</span><span>🧒 کودک</span></div></section>
+<section class="cta"><h2>آماده‌ای؟</h2><p>یک دقیقه وقت بذار، یه برنامه‌ی خوب بگیر.</p><a class="btn" href="app.html">بزن بریم 🚀</a></section>
+<footer>ساخته‌شده با ❤️ برای تهرانی‌ها · اطلاعات ممکن است قدیمی باشد؛ قبل از رفتن تماس بگیرید.</footer>
+<script>fetch('data/places.json').then(r=>r.json()).then(d=>n.textContent=d.length.toLocaleString('fa-IR')+'+')</script>
+</body></html>
