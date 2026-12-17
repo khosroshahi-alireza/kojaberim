@@ -1,13 +1,12 @@
 @import url('https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css');
-:root{--ink:#16161a;--mut:#74747c;--line:#e8e6e1;--bg:#faf9f6;--card:#fff;--acc:#1f3d36;--acc2:#c8553d}
+:root{--a:#ff6b4a;--b:#ff3d81;--c:#7c4dff;--ink:#1d1b2e;--mut:#6b6880;--bg:#faf7ff}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;font-family:Vazirmatn,Tahoma,sans-serif;background:var(--bg);color:var(--ink);line-height:1.8;-webkit-font-smoothing:antialiased}
+body{margin:0;font-family:Vazirmatn,Tahoma,sans-serif;background:var(--bg);color:var(--ink);line-height:1.8}
 a{text-decoration:none;color:inherit}
-.btn{display:inline-block;padding:13px 28px;border-radius:12px;background:var(--ink);color:#fff;font:inherit;font-weight:500;border:1px solid var(--ink);cursor:pointer;transition:.2s}
-.btn:hover{background:var(--acc);border-color:var(--acc)}
-.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
-.btn.ghost:hover{border-color:var(--ink);background:transparent}
-nav{display:flex;justify-content:space-between;align-items:center;max-width:1000px;margin:auto;padding:22px 24px}
-nav b{font-size:18px;font-weight:700;letter-spacing:-.3px}
-nav a:not(.btn){color:var(--mut);font-size:14px}
+.grad{background:linear-gradient(135deg,var(--a),var(--b) 55%,var(--c));-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{display:inline-block;padding:14px 30px;border-radius:99px;background:linear-gradient(135deg,var(--a),var(--b));color:#fff;font:inherit;font-weight:700;border:0;cursor:pointer;box-shadow:0 10px 30px #ff3d8140;transition:.2s}
+.btn:hover{transform:translateY(-2px) scale(1.02)}
+.btn.ghost{background:#fff;color:var(--ink);box-shadow:0 4px 16px #0001}
+nav{display:flex;justify-content:space-between;align-items:center;max-width:1100px;margin:auto;padding:18px 20px}
+nav b{font-size:22px}

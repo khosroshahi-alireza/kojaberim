@@ -48,8 +48,8 @@ function render(p){
   ${row('مدت پیشنهادی',p.duration_minutes?fa(p.duration_minutes)+' دقیقه':'')}
   ${row('تلفن',phones)}${row('مترو/اتوبوس',p.nearest_metro_or_bus)}
   ${p.website_or_instagram?row('وب/اینستاگرام',p.website_or_instagram):''}</div>
-  ${p.confidence==='low'?'<div class="warn">اطلاعات این مکان کم‌اعتماد است.</div>':''}
-  <div class="actions"><a class="btn" href="${url}" target="_blank" rel="noopener">مسیریابی / نقشه</a><button class="btn ghost" type="button" onclick="pick()">یکی دیگه </button></div></div>`;
+  ${p.confidence==='low'?'<div class="warn">⚠️ اطلاعات این مکان کم‌اعتماد است.</div>':''}
+  <div class="actions"><a class="btn" href="${url}" target="_blank" rel="noopener">📍 مسیریابی / نقشه</a><button class="btn ghost" type="button" onclick="pick()">یکی دیگه 🔄</button></div></div>`;
   const m=$('map');
   if(hasC&&window.L){
     m.hidden=false;
